@@ -1,1 +1,1 @@
-Welcome to the Cangjie5 wiki!
+分類收錄包含特定部件或結構的字，以便檢索、編輯。
